@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: rgb(24, 24, 24);
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        display: flex;
+        flex-direction: row;
+      }
+      .menu {
+        display: flex;
+        flex-direction: column;
+        width: 50px;
+        border-right: 1px solid rgb(60, 60, 60);
+        border-top: 1px solid rgb(60, 60, 60);
+      }
+      .left {
+        font-size: 13px;
+        color: white;
+        display: flex;
+        flex-direction: row;
+      }
+      .top {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 150px;
+        border-bottom: 1px solid rgb(60, 60, 60);
+      }
+      .small {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        gap: 2px;
+        margin-top: -15px;
+      }
+      .box {
+        display: flex;
+        flex-direction: column;
+      }
+      .openedit {
+        border-bottom: 1px solid rgb(60, 60, 60);
+      }
+      .explor {
+        border-right: 1px solid rgb(60, 60, 60);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <div class="menu">
+          <img src="documents.png" />
+          <img src="lines.png" />
+          <img src="pause.png" />
+          <img src="one.png" />
+          <img style="margin-top: 530px" src="profile.png" />
+          <img src="settings.png" />
+        </div>
+        <div class="explor">
+          <div class="top">
+            <p>EXPLORER</p>
+            <p>...</p>
+          </div>
+          <div class="openedit">
+            <p>OPEN EDITORS</p>
+            <div class="box">
+              <div class="small">
+                <img style="width: 20px" src="gitignor.png" />
+                <p>index.html</p>
+              </div>
+            </div>
+          </div>
+          <div class="open">
+            <p>RESULTS-SUMMARY-COMPANENTS</p>
+            <div class="box">
+              <div class="small">
+                <img style="width: 20px" src="gitignor.png" />
+                <p>assets</p>
+              </div>
+              <div class="small">
+                <img style="width: 20px" src="firstt.png" />
+                <p>.gitignore</p>
+              </div>
+              <div class="small">
+                <img style="width: 20px" src="JSON1.png" />
+                <p>data.json</p>
+              </div>
+              <div class="small">
+                <img style="width: 20px" src="JSON1.png" />
+                <p>data.json</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img style="width: 1200px" src="right.png" />
+    </div>
+  </body>
+</html>
